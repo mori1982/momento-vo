@@ -126,12 +126,6 @@
   },
   {
     "n": 16,
-    "nome": "Alta Síndicos Profissionais (São Paulo)",
-    "site": "",
-    "redes": []
-  },
-  {
-    "n": 17,
     "nome": "EMET Síndicos Profissionais",
     "site": "https://emetcondominios.com.br",
     "redes": [
@@ -142,13 +136,13 @@
     ]
   },
   {
-    "n": 18,
+    "n": 17,
     "nome": "DSP Gestão Profissional",
     "site": "https://dspsindicoprofissional.com.br",
     "redes": []
   },
   {
-    "n": 19,
+    "n": 18,
     "nome": "i3G Síndicos Profissionais",
     "site": "https://i3g.com.br/site/sindico-profissional",
     "redes": [
@@ -163,13 +157,13 @@
     ]
   },
   {
-    "n": 20,
+    "n": 19,
     "nome": "Condovalor (B & B Síndicos Profissionais)",
     "site": "https://condovalor.com.br",
     "redes": []
   },
   {
-    "n": 21,
+    "n": 20,
     "nome": "Atalaia Sindicatura",
     "site": "https://atalaiasindicatura.com.br",
     "redes": [
@@ -180,19 +174,19 @@
     ]
   },
   {
-    "n": 22,
+    "n": 21,
     "nome": "Cropanizzo Síndico Profissional",
     "site": "https://cropanizzo.com.br",
     "redes": []
   },
   {
-    "n": 23,
+    "n": 22,
     "nome": "Bom Síndico",
     "site": "https://bomsindico.com.br",
     "redes": []
   },
   {
-    "n": 24,
+    "n": 23,
     "nome": "NS Assessoria (sindicoprofissional.com)",
     "site": "https://sindicoprofissional.com",
     "redes": [
@@ -203,7 +197,7 @@
     ]
   },
   {
-    "n": 25,
+    "n": 24,
     "nome": "Flávio Pierobon / FGP Sindicância Profissional",
     "site": "https://flaviopierobon.com.br",
     "redes": [
@@ -218,7 +212,7 @@
     ]
   },
   {
-    "n": 26,
+    "n": 25,
     "nome": "4 Delta Síndica Profissional",
     "site": "https://4deltasindica.com.br",
     "redes": [
@@ -229,7 +223,7 @@
     ]
   },
   {
-    "n": 27,
+    "n": 26,
     "nome": "Nahas Torres Síndicos Profissionais",
     "site": "",
     "redes": [
@@ -240,25 +234,25 @@
     ]
   },
   {
-    "n": 28,
+    "n": 27,
     "nome": "Trustee Síndicos Profissionais",
     "site": "https://trusteesindicos.com.br",
     "redes": []
   },
   {
-    "n": 29,
+    "n": 28,
     "nome": "Lightman Assessores",
     "site": "https://lightman.com.br",
     "redes": []
   },
   {
-    "n": 30,
+    "n": 29,
     "nome": "CL Síndicos",
     "site": "https://clsindicos.com.br",
     "redes": []
   },
   {
-    "n": 31,
+    "n": 30,
     "nome": "IR Síndico Profissional",
     "site": "https://irsindico.com.br",
     "redes": [
