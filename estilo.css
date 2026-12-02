@@ -437,12 +437,15 @@ section { padding: var(--s8) 0; scroll-margin-top: 80px; }
   border: 1px solid var(--linha);
   border-left: 3px solid var(--bronze);
   border-radius: var(--r-md);
-  padding: var(--s3) var(--s4);
+  padding: var(--s4);
   display: grid;
   grid-template-columns: auto 1fr;
   column-gap: var(--s3);
   row-gap: 2px;
 }
+.cand.acomp-participar { border-left-color: var(--bronze); }
+.cand.acomp-aguardando { border-left-color: var(--areia-tinta); }
+.cand.acomp-declinou { border-left-color: var(--erro); }
 .cand .n {
   font-family: var(--f-titulo);
   font-weight: 700;
@@ -459,6 +462,30 @@ section { padding: var(--s8) 0; scroll-margin-top: 80px; }
   flex-wrap: wrap;
   align-items: center;
   gap: 0 var(--s3);
+}
+.cand .cand-contato,
+.cand .cand-status,
+.cand .cand-quest {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 14ch minmax(0, 1fr);
+  gap: var(--s3);
+  align-items: start;
+  padding: var(--s2) 0 0;
+  font-size: var(--t-peq);
+}
+.cand .cand-quest { padding-bottom: 0; }
+.cand .cand-contato::before,
+.cand .cand-status::before,
+.cand .cand-quest::before {
+  content: attr(data-label);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--cinza);
+  line-height: 1.3;
+  padding-top: 3px;
 }
 .cand .site {
   display: inline-flex;
@@ -511,7 +538,7 @@ section { padding: var(--s8) 0; scroll-margin-top: 80px; }
   .lista { gap: 0; }
   .lista-cab, .cand {
     display: grid;
-    grid-template-columns: 56px minmax(0, 1.5fr) minmax(0, 1.3fr);
+    grid-template-columns: 56px minmax(0, 1.5fr) minmax(9rem, 0.85fr) minmax(10rem, 0.9fr) minmax(9rem, 0.8fr);
     column-gap: var(--s4);
     align-items: center;
   }
@@ -532,12 +559,27 @@ section { padding: var(--s8) 0; scroll-margin-top: 80px; }
     padding: 8px var(--s5);
     min-height: 64px;
     background: var(--branco);
+    align-items: center;
   }
   .cand:last-child { border-bottom: 0; }
   .cand.par { background: var(--creme); }
-  .cand:hover { background: var(--areia); }
-  .cand .links { grid-column: auto; }
-  .cand .n { font-size: 20px; }
+  /* Sem hover em areia: o chip "Aguardando retorno" usa o mesmo fundo. */
+  .cand .n { font-size: 20px; grid-row: 1 / span 2; }
+  .cand .emp { grid-column: 2; grid-row: 1; }
+  .cand .links { grid-column: 2; grid-row: 2; }
+  .cand.so-nome .links { display: none; }
+  .cand .cand-contato,
+  .cand .cand-status,
+  .cand .cand-quest {
+    display: flex;
+    grid-column: auto;
+    grid-row: 1 / span 2;
+    padding: 0;
+    align-items: center;
+  }
+  .cand .cand-contato::before,
+  .cand .cand-status::before,
+  .cand .cand-quest::before { content: none; }
   .vazio { margin-top: var(--s4); }
 }
 
@@ -658,7 +700,7 @@ a.vol-nome:hover { color: var(--bronze-escuro); text-decoration: underline; text
 }
 
 /* ============================================================
-   Acompanhamento das empresas convidadas (/acompanhamento/)
+   Status das empresas convidadas, na seção #candidatos
    Visual conforme spec do Steve (02/12/2026).
    Cores sólidas apenas. Sem degradê, sombra, opacidade ou rgba.
    Não redefinir :root completo nem @font-face; não alterar .chip
@@ -724,12 +766,14 @@ h1.acomp-titulo {
 }
 
 /* Chips de status desta página: mesmo molde, símbolo no lugar do ponto. */
-.acomp-tabela .chip {
+.acomp-tabela .chip,
+.lista .chip {
   width: max-content;
   max-width: 100%;
   border: 1px solid transparent;
 }
-.acomp-tabela .chip::before {
+.acomp-tabela .chip::before,
+.lista .chip::before {
   width: auto;
   height: auto;
   border-radius: 0;
@@ -745,21 +789,24 @@ h1.acomp-titulo {
   color: var(--navy);
   border-color: var(--bronze);
 }
-.acomp-tabela .st-participar::before { content: "✓"; }
+.acomp-tabela .st-participar::before,
+.lista .st-participar::before { content: "✓"; }
 
 .st-aguardando {
   background: var(--areia);
   color: var(--areia-tinta);
   border-color: var(--areia);
 }
-.acomp-tabela .st-aguardando::before { content: "–"; }
+.acomp-tabela .st-aguardando::before,
+.lista .st-aguardando::before { content: "–"; }
 
 .st-declinou {
   background: var(--erro);
   color: var(--branco);
   border-color: var(--erro);
 }
-.acomp-tabela .st-declinou::before { content: "×"; }
+.acomp-tabela .st-declinou::before,
+.lista .st-declinou::before { content: "×"; }
 
 .acomp-sim { font-weight: 600; color: var(--tinta); }
 .acomp-nao { font-weight: 400; color: var(--cinza); }

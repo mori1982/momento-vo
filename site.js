@@ -124,8 +124,77 @@
     return "";
   }
 
-  function renderCandidatos(listaDados) {
-    var dados = Array.isArray(listaDados) ? listaDados : [];
+  function infoStatus(status) {
+    if (status === "vai_participar") {
+      return { ordem: 0, cls: "acomp-participar", chip: "st-participar", rotulo: "Vai participar" };
+    }
+    if (status === "declinou") {
+      return { ordem: 2, cls: "acomp-declinou", chip: "st-declinou", rotulo: "Declinou" };
+    }
+    return { ordem: 1, cls: "acomp-aguardando", chip: "st-aguardando", rotulo: "Aguardando retorno" };
+  }
+
+  function rotuloCard(chave, n) {
+    if (chave === "vai_participar") return n === 1 ? "vai participar" : "vão participar";
+    if (chave === "declinou") return n === 1 ? "declinou" : "declinaram";
+    return "aguardando retorno";
+  }
+
+  function aplicarDataCandidatos(texto, iso) {
+    var node = document.getElementById("atualizado-candidatos");
+    if (!node) return;
+    node.textContent = texto || "";
+    if (iso) node.setAttribute("datetime", iso);
+  }
+
+  function celulaContato(info) {
+    var wrap = el("span", { class: "cand-contato", "data-label": "Contatada" });
+    if (!info || !info.contatada) {
+      wrap.appendChild(el("span", { class: "acomp-nao" }, "Não"));
+      return wrap;
+    }
+    var fluxo = el("span", { class: "acomp-contato" });
+    fluxo.appendChild(el("span", { class: "acomp-sim" }, "Sim"));
+    if (info.data_contato) {
+      fluxo.appendChild(document.createTextNode(", "));
+      fluxo.appendChild(el("span", { class: "acomp-data" }, info.data_contato));
+    }
+    wrap.appendChild(fluxo);
+    return wrap;
+  }
+
+  function renderResumo(totais) {
+    var ul = document.getElementById("acomp-resumo");
+    if (!ul || !totais) return;
+    ul.textContent = "";
+    var itens = [
+      ["acomp-card-total", totais.total, "empresas convidadas"],
+      ["acomp-card-participar", totais.vai_participar, rotuloCard("vai_participar", totais.vai_participar)],
+      ["acomp-card-aguardando", totais.aguardando_retorno, rotuloCard("aguardando_retorno", totais.aguardando_retorno)],
+      ["acomp-card-declinou", totais.declinou, rotuloCard("declinou", totais.declinou)]
+    ];
+    itens.forEach(function (item) {
+      var li = el("li", { class: "acomp-card " + item[0] });
+      li.appendChild(el("b", null, String(item[1] == null ? "0" : item[1])));
+      li.appendChild(el("span", null, item[2]));
+      ul.appendChild(li);
+    });
+    ul.hidden = false;
+  }
+
+  function mapaAcompanhamento(acomp) {
+    var mapa = {};
+    var empresas = acomp && Array.isArray(acomp.empresas) ? acomp.empresas : [];
+    empresas.forEach(function (e) {
+      if (!e || !e.empresa) return;
+      mapa[norm(e.empresa)] = e;
+    });
+    return mapa;
+  }
+
+  function renderCandidatos(listaDados, acomp) {
+    var dados = Array.isArray(listaDados) ? listaDados.slice() : [];
+    var mapa = mapaAcompanhamento(acomp);
     var ul = document.getElementById("lista");
     var contagem = document.getElementById("contagem");
     var vazio = document.getElementById("vazio");
@@ -134,9 +203,22 @@
     ul.textContent = "";
     var itens = [];
 
+    dados.sort(function (a, b) {
+      var ia = infoStatus((mapa[norm(a && a.nome)] || {}).status);
+      var ib = infoStatus((mapa[norm(b && b.nome)] || {}).status);
+      if (ia.ordem !== ib.ordem) return ia.ordem - ib.ordem;
+      var na = norm(a && a.nome);
+      var nb = norm(b && b.nome);
+      if (na < nb) return -1;
+      if (na > nb) return 1;
+      return 0;
+    });
+
     dados.forEach(function (c, i) {
       if (!c || !c.nome) return;
-      var li = el("li", { class: "cand" });
+      var info = mapa[norm(c.nome)] || null;
+      var st = infoStatus(info && info.status);
+      var li = el("li", { class: "cand " + st.cls });
       var numero = c.n != null ? c.n : i + 1;
       li.appendChild(el("span", { class: "n" }, dois(numero)));
       li.appendChild(el("span", { class: "emp" }, c.nome));
@@ -168,6 +250,14 @@
       });
       if (!tem) li.classList.add("so-nome");
       li.appendChild(links);
+      li.appendChild(celulaContato(info));
+      var statusCell = el("span", { class: "cand-status", "data-label": "Status" });
+      statusCell.appendChild(el("span", { class: "chip " + st.chip }, st.rotulo));
+      li.appendChild(statusCell);
+      var quest = el("span", { class: "cand-quest", "data-label": "Questionário enviado" });
+      var enviado = info && info.questionario_enviado;
+      quest.appendChild(el("span", { class: enviado ? "acomp-sim" : "acomp-nao" }, enviado ? "Sim" : "Não"));
+      li.appendChild(quest);
       li.dataset.busca = norm(c.nome);
       ul.appendChild(li);
       itens.push(li);
@@ -175,6 +265,10 @@
 
     var total = itens.length;
     if (totalNode) totalNode.textContent = String(total);
+    if (acomp) {
+      aplicarDataCandidatos(acomp.atualizado || "", acomp.atualizado_iso || "");
+      renderResumo(acomp.totais);
+    }
 
     function filtrar() {
       var termo = norm(campo.value);
@@ -273,7 +367,12 @@
     mostrarErro("erro-etapas");
   });
 
-  carregar("data/candidatos.json").then(renderCandidatos).catch(function () {
+  Promise.all([
+    carregar("data/candidatos.json"),
+    carregar("data/acompanhamento.json").catch(function () { return null; })
+  ]).then(function (pares) {
+    renderCandidatos(pares[0], pares[1]);
+  }).catch(function () {
     mostrarErro("erro-candidatos");
     var contagem = document.getElementById("contagem");
     if (contagem) contagem.textContent = "";

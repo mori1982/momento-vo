@@ -117,15 +117,15 @@ Não há seção de contato pessoal no site. Dúvidas e indicações vão pelos 
 Arquivo: `data/voluntarios.json`. Cada pessoa tem `nome` e, se houver, `papel`. A mesma lista aparece no box **Quem conduz** da abertura. Não inclua telefone, WhatsApp, e-mail nem unidade.
 
 
-### Acompanhamento
+### Andamento dos convites (seção Candidatos)
 
-A página `/acompanhamento/` mostra o andamento dos convites. O HTML e o JSON (`data/acompanhamento.json`) são gerados pelo script:
+O resumo (quatro cartões) e o status de cada empresa aparecem na seção **Candidatos** da home, a partir de `data/acompanhamento.json`. O arquivo é gerado pelo script:
 
 ```bash
 python3 /workspace/condominio-transicao/selecao-sindico/painel-status/gerar-pagina.py
 ```
 
-A fonte é `selecao-sindico/painel-status/status-empresas.csv`. A coluna de evidência é só interna e não entra no site. Depois de gerar, faça o commit na `main` para o GitHub Pages publicar. A linha **Atualizado em** sai no formato `DD/MM/AAAA, HH:MM` (horário de Brasília).
+A fonte é `selecao-sindico/painel-status/status-empresas.csv`. A coluna de evidência é só interna e não entra no site. A linha **Atualizado em** da seção sai no formato `DD/MM/AAAA, HH:MM` (horário de Brasília). O endereço `/acompanhamento/` redireciona para `/#candidatos`.
 
 ## Publicar no GitHub Pages
 
