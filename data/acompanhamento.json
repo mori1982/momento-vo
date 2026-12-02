@@ -1,0 +1,222 @@
+{
+  "atualizado": "02/12/2026, 15:16",
+  "atualizado_iso": "2026-12-02T15:16:00-03:00",
+  "totais": {
+    "total": 30,
+    "vai_participar": 6,
+    "aguardando_retorno": 22,
+    "declinou": 2
+  },
+  "empresas": [
+    {
+      "empresa": "Advanced Governança Condominial (Síndico Advanced)",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "vai_participar",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Atalaia Sindicatura",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "vai_participar",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "DSP Gestão Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "vai_participar",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "EMET Síndicos Profissionais",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "vai_participar",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "i3G Síndicos Profissionais",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "vai_participar",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Vivai Gestão e Facilities",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "vai_participar",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "4 Delta Síndica Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "A2EPP (Adriano Ambrosino EPP)",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "ADM Síndico e Gestão Condominial Ltda",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Aura Gestão Condominial",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Bom Síndico",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "CL Síndicos",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Condovalor (B & B Síndicos Profissionais)",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Cropanizzo Síndico Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "D'Accord Síndicos Profissionais",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Fernando Pereira – Síndico Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Flávio Pierobon / FGP Sindicância Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "IR Síndico Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Lightman Assessores",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Nahas Torres Síndicos Profissionais",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "NewCondo",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "NS Assessoria (sindicoprofissional.com)",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Padrão Condominial",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "REV Apoio Administrativo Ltda",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "SAG Condominial",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Sindicância Profissional",
+      "contatada": false,
+      "data_contato": "",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "SíndicoTec",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Trustee Síndicos Profissionais",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "aguardando_retorno",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Síndico Gestão Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "declinou",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Vieira Souto Síndicos",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "declinou",
+      "questionario_enviado": false
+    }
+  ]
+}

@@ -116,6 +116,17 @@ Não há seção de contato pessoal no site. Dúvidas e indicações vão pelos 
 
 Arquivo: `data/voluntarios.json`. Cada pessoa tem `nome` e, se houver, `papel`. A mesma lista aparece no box **Quem conduz** da abertura. Não inclua telefone, WhatsApp, e-mail nem unidade.
 
+
+### Acompanhamento
+
+A página `/acompanhamento/` mostra o andamento dos convites. O HTML e o JSON (`data/acompanhamento.json`) são gerados pelo script:
+
+```bash
+python3 /workspace/condominio-transicao/selecao-sindico/painel-status/gerar-pagina.py
+```
+
+A fonte é `selecao-sindico/painel-status/status-empresas.csv`. A coluna de evidência é só interna e não entra no site. Depois de gerar, faça o commit na `main` para o GitHub Pages publicar. A linha **Atualizado em** sai no formato `DD/MM/AAAA, HH:MM` (horário de Brasília).
+
 ## Publicar no GitHub Pages
 
 O site é publicado pelo GitHub Pages em modo legado, a partir da branch `main` na raiz do repositório. O arquivo `CNAME` contém `sindico.momento-vo.com.br`. Não use um workflow do Actions para o deploy: o Pages está no modo legado e o workflow anterior falhava.
