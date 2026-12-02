@@ -254,7 +254,7 @@
       var statusCell = el("span", { class: "cand-status", "data-label": "Status" });
       statusCell.appendChild(el("span", { class: "chip " + st.chip }, st.rotulo));
       li.appendChild(statusCell);
-      var quest = el("span", { class: "cand-quest", "data-label": "Questionário enviado" });
+      var quest = el("span", { class: "cand-quest", "data-label": "Questionário recebido" });
       var enviado = info && info.questionario_enviado;
       quest.appendChild(el("span", { class: enviado ? "acomp-sim" : "acomp-nao" }, enviado ? "Sim" : "Não"));
       li.appendChild(quest);
