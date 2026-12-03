@@ -1,13 +1,20 @@
 {
-  "atualizado": "03/12/2026, 10:47",
-  "atualizado_iso": "2026-12-03T10:47:00-03:00",
+  "atualizado": "03/12/2026, 14:06",
+  "atualizado_iso": "2026-12-03T14:06:00-03:00",
   "totais": {
     "total": 30,
-    "vai_participar": 7,
-    "aguardando_retorno": 20,
+    "vai_participar": 8,
+    "aguardando_retorno": 19,
     "declinou": 3
   },
   "empresas": [
+    {
+      "empresa": "4 Delta Síndica Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "vai_participar",
+      "questionario_enviado": true
+    },
     {
       "empresa": "Advanced Governança Condominial (Síndico Advanced)",
       "contatada": true,
@@ -41,7 +48,7 @@
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "vai_participar",
-      "questionario_enviado": false
+      "questionario_enviado": true
     },
     {
       "empresa": "i3G Síndicos Profissionais",
@@ -55,13 +62,6 @@
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "vai_participar",
-      "questionario_enviado": false
-    },
-    {
-      "empresa": "4 Delta Síndica Profissional",
-      "contatada": true,
-      "data_contato": "02/12/2026",
-      "status": "aguardando_retorno",
       "questionario_enviado": false
     },
     {
