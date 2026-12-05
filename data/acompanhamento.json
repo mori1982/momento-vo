@@ -1,6 +1,6 @@
 {
-  "atualizado": "05/12/2026, 09:07",
-  "atualizado_iso": "2026-12-05T09:07:00-03:00",
+  "atualizado": "05/12/2026, 09:19",
+  "atualizado_iso": "2026-12-05T09:19:00-03:00",
   "totais": {
     "total": 31,
     "vai_participar": 10,
@@ -80,8 +80,8 @@
     },
     {
       "empresa": "15 Anos Gestão Condominial",
-      "contatada": false,
-      "data_contato": "",
+      "contatada": true,
+      "data_contato": "05/12/2026",
       "status": "aguardando_retorno",
       "questionario_enviado": false
     },
