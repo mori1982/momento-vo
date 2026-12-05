@@ -1,11 +1,11 @@
 {
-  "atualizado": "05/12/2026, 09:52",
-  "atualizado_iso": "2026-12-05T09:52:00-03:00",
+  "atualizado": "05/12/2026, 10:52",
+  "atualizado_iso": "2026-12-05T10:52:00-03:00",
   "totais": {
     "total": 31,
     "vai_participar": 10,
-    "aguardando_retorno": 17,
-    "declinou": 4
+    "aguardando_retorno": 16,
+    "declinou": 5
   },
   "empresas": [
     {
@@ -121,13 +121,6 @@
       "questionario_enviado": false
     },
     {
-      "empresa": "Cropanizzo Síndico Profissional",
-      "contatada": true,
-      "data_contato": "02/12/2026",
-      "status": "aguardando_retorno",
-      "questionario_enviado": false
-    },
-    {
       "empresa": "Flávio Pierobon / FGP Sindicância Profissional",
       "contatada": true,
       "data_contato": "02/12/2026",
@@ -199,6 +192,13 @@
     },
     {
       "empresa": "CL Síndicos",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "declinou",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Cropanizzo Síndico Profissional",
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "declinou",
