@@ -1,11 +1,11 @@
 {
-  "atualizado": "04/12/2026, 10:48",
-  "atualizado_iso": "2026-12-04T10:48:00-03:00",
+  "atualizado": "05/12/2026, 07:51",
+  "atualizado_iso": "2026-12-05T07:51:00-03:00",
   "totais": {
     "total": 30,
     "vai_participar": 10,
-    "aguardando_retorno": 17,
-    "declinou": 3
+    "aguardando_retorno": 16,
+    "declinou": 4
   },
   "empresas": [
     {
@@ -184,13 +184,6 @@
       "questionario_enviado": false
     },
     {
-      "empresa": "SíndicoTec",
-      "contatada": true,
-      "data_contato": "02/12/2026",
-      "status": "aguardando_retorno",
-      "questionario_enviado": false
-    },
-    {
       "empresa": "Trustee Síndicos Profissionais",
       "contatada": true,
       "data_contato": "02/12/2026",
@@ -206,6 +199,13 @@
     },
     {
       "empresa": "Síndico Gestão Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "declinou",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "SíndicoTec",
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "declinou",
