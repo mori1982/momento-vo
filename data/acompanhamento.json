@@ -1,10 +1,10 @@
 {
-  "atualizado": "05/12/2026, 07:51",
-  "atualizado_iso": "2026-12-05T07:51:00-03:00",
+  "atualizado": "05/12/2026, 09:07",
+  "atualizado_iso": "2026-12-05T09:07:00-03:00",
   "totais": {
-    "total": 30,
+    "total": 31,
     "vai_participar": 10,
-    "aguardando_retorno": 16,
+    "aguardando_retorno": 17,
     "declinou": 4
   },
   "empresas": [
@@ -76,6 +76,13 @@
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "vai_participar",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "15 Anos Gestão Condominial",
+      "contatada": false,
+      "data_contato": "",
+      "status": "aguardando_retorno",
       "questionario_enviado": false
     },
     {
