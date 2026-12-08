@@ -1,5 +1,5 @@
 {
-  "atualizado": "03/12/2026",
+  "atualizado": "08/12/2026",
   "etapas": [
     {
       "etapa": "Levantamento de candidatos",
@@ -22,8 +22,8 @@
     {
       "etapa": "Prazo para dúvidas das empresas",
       "data": "até 08/12/2026",
-      "status": "previsto",
-      "obs": ""
+      "status": "concluído",
+      "obs": "Prazo encerrado em 08/12/2026"
     },
     {
       "etapa": "Prazo de respostas",

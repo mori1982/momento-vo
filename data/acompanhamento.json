@@ -1,6 +1,6 @@
 {
-  "atualizado": "07/12/2026, 23:03",
-  "atualizado_iso": "2026-12-07T23:03:00-03:00",
+  "atualizado": "08/12/2026, 20:03",
+  "atualizado_iso": "2026-12-08T20:03:00-03:00",
   "totais": {
     "total": 31,
     "vai_participar": 10,
@@ -41,7 +41,7 @@
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "vai_participar",
-      "questionario_enviado": false
+      "questionario_enviado": true
     },
     {
       "empresa": "EMET Síndicos Profissionais",
@@ -69,7 +69,7 @@
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "vai_participar",
-      "questionario_enviado": false
+      "questionario_enviado": true
     },
     {
       "empresa": "Vivai Gestão e Facilities",
