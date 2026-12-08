@@ -1,11 +1,11 @@
 {
-  "atualizado": "05/12/2026, 10:56",
-  "atualizado_iso": "2026-12-05T10:56:00-03:00",
+  "atualizado": "07/12/2026, 23:03",
+  "atualizado_iso": "2026-12-07T23:03:00-03:00",
   "totais": {
     "total": 31,
     "vai_participar": 10,
-    "aguardando_retorno": 15,
-    "declinou": 6
+    "aguardando_retorno": 13,
+    "declinou": 8
   },
   "empresas": [
     {
@@ -128,13 +128,6 @@
       "questionario_enviado": false
     },
     {
-      "empresa": "Nahas Torres Síndicos Profissionais",
-      "contatada": true,
-      "data_contato": "02/12/2026",
-      "status": "aguardando_retorno",
-      "questionario_enviado": false
-    },
-    {
       "empresa": "NewCondo",
       "contatada": true,
       "data_contato": "02/12/2026",
@@ -150,13 +143,6 @@
     },
     {
       "empresa": "Padrão Condominial",
-      "contatada": true,
-      "data_contato": "02/12/2026",
-      "status": "aguardando_retorno",
-      "questionario_enviado": false
-    },
-    {
-      "empresa": "REV Apoio Administrativo Ltda",
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "aguardando_retorno",
@@ -199,6 +185,20 @@
     },
     {
       "empresa": "Cropanizzo Síndico Profissional",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "declinou",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "Nahas Torres Síndicos Profissionais",
+      "contatada": true,
+      "data_contato": "02/12/2026",
+      "status": "declinou",
+      "questionario_enviado": false
+    },
+    {
+      "empresa": "REV Apoio Administrativo Ltda",
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "declinou",
