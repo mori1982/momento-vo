@@ -1,23 +1,23 @@
 {
-  "atualizado": "08/12/2026",
+  "atualizado": "10/12/2026",
   "etapas": [
     {
       "etapa": "Levantamento de candidatos",
       "data": "27/11/2026",
-      "status": "em andamento",
-      "obs": "30 empresas e síndicos listados (propostas recebidas, pesquisa e indicações)"
+      "status": "concluído",
+      "obs": "31 empresas e síndicos na lista oficial"
     },
     {
       "etapa": "Aprovação do questionário pela comissão",
       "data": "até 30/11/2026",
-      "status": "em andamento",
+      "status": "concluído",
       "obs": ""
     },
     {
       "etapa": "Envio do questionário às empresas",
       "data": "até 04/12/2026",
-      "status": "previsto",
-      "obs": ""
+      "status": "concluído",
+      "obs": "Convites enviados em 02/12/2026"
     },
     {
       "etapa": "Prazo para dúvidas das empresas",
@@ -28,8 +28,8 @@
     {
       "etapa": "Prazo de respostas",
       "data": "até 09/12/2026",
-      "status": "previsto",
-      "obs": ""
+      "status": "concluído",
+      "obs": "Prazo encerrado em 09/12/2026"
     },
     {
       "etapa": "Triagem pelos critérios eliminatórios",
