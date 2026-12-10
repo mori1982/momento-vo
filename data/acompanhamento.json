@@ -1,11 +1,11 @@
 {
-  "atualizado": "08/12/2026, 20:03",
-  "atualizado_iso": "2026-12-08T20:03:00-03:00",
+  "atualizado": "10/12/2026, 16:10",
+  "atualizado_iso": "2026-12-10T16:10:00-03:00",
   "totais": {
     "total": 31,
     "vai_participar": 10,
-    "aguardando_retorno": 13,
-    "declinou": 8
+    "aguardando_retorno": 12,
+    "declinou": 9
   },
   "empresas": [
     {
@@ -103,7 +103,7 @@
       "empresa": "Aura Gestão Condominial",
       "contatada": true,
       "data_contato": "02/12/2026",
-      "status": "aguardando_retorno",
+      "status": "declinou",
       "questionario_enviado": false
     },
     {
