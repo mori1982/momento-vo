@@ -1,5 +1,5 @@
 {
-  "atualizado": "10/12/2026",
+  "atualizado": "16/12/2026",
   "etapas": [
     {
       "etapa": "Levantamento de candidatos",
@@ -34,19 +34,19 @@
     {
       "etapa": "Triagem pelos critérios eliminatórios",
       "data": "15/12/2026",
-      "status": "previsto",
+      "status": "concluído",
       "obs": ""
     },
     {
       "etapa": "Avaliação independente pelos voluntários",
       "data": "17/12/2026",
-      "status": "previsto",
+      "status": "concluído",
       "obs": ""
     },
     {
       "etapa": "Checagem de referências e pré-seleção (até 8)",
       "data": "18/12/2026",
-      "status": "previsto",
+      "status": "concluído",
       "obs": ""
     },
     {
