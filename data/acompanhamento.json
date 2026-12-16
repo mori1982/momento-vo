@@ -1,11 +1,11 @@
 {
-  "atualizado": "10/12/2026, 16:15",
-  "atualizado_iso": "2026-12-10T16:15:00-03:00",
+  "atualizado": "16/12/2026, 10:00",
+  "atualizado_iso": "2026-12-16T10:00:00-03:00",
   "totais": {
     "total": 31,
-    "vai_participar": 13,
+    "vai_participar": 12,
     "aguardando_retorno": 9,
-    "declinou": 9
+    "declinou": 10
   },
   "empresas": [
     {
@@ -33,7 +33,7 @@
       "empresa": "D'Accord Síndicos Profissionais",
       "contatada": true,
       "data_contato": "02/12/2026",
-      "status": "vai_participar",
+      "status": "declinou",
       "questionario_enviado": false
     },
     {
