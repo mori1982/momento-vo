@@ -1,6 +1,6 @@
 {
-  "atualizado": "16/12/2026, 10:00",
-  "atualizado_iso": "2026-12-16T10:00:00-03:00",
+  "atualizado": "16/12/2026, 22:50",
+  "atualizado_iso": "2026-12-16T22:50:00-03:00",
   "totais": {
     "total": 31,
     "vai_participar": 12,
@@ -20,7 +20,7 @@
       "contatada": true,
       "data_contato": "02/12/2026",
       "status": "vai_participar",
-      "questionario_enviado": false
+      "questionario_enviado": true
     },
     {
       "empresa": "Atalaia Sindicatura",
