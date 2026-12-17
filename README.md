@@ -63,7 +63,7 @@ Arquivo: `data/cronograma.json`
 
 Arquivo: `data/candidatos.json`
 
-A página mostra só o nome, o site e a rede social. Quem não tiver site nem rede aparece só com o nome. O contador ("31 candidatos") é calculado deste arquivo.
+A página mostra só o nome, o site e a rede social. Quem não tiver site nem rede aparece só com o nome. O contador ("32 candidatos") é calculado deste arquivo.
 
 ```json
 {
